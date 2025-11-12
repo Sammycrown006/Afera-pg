@@ -1,0 +1,56 @@
+.pages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(./assets/bg-pics/everest.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+}
+.pages > h1 {
+    font-size: 4rem;
+    font-weight: 500;
+    font-family: 'Courier New', Courier, monospace;
+}
+.products {
+    background-image: url(./assets/bg-pics/j-shrine.jpg);
+}
+.products > h1 {
+    color: black;
+    padding-top: 1rem;
+    font-weight: 700;
+}
+.services {
+    background-image: url(./assets/bg-pics/sun-light.jpg);
+}
+.services > h1 {
+    color: black;
+}
+.sign-up {
+    background-image: url(./assets/bg-pics/Cloud-mt.jpg);
+}
+.cards-pg {
+    background-image: url(./assets/bg-pics/Water-fall.jpg);
+}
+.cards-pg2 {
+    background-image: url(./assets/bg-pics/flower-beach.jpg);
+}
+.cards-pg2 > h1 {
+    color: black;
+}
+.cards-pg3 {
+    background-image: url(./assets/bg-pics/j-temple.jpg);
+}
+.cards-pg4 {
+    background-image: url(./assets/bg-pics/everest.jpg);
+}
+.cards-pg5 {
+    background-image: url(./assets/bg-pics/sun-stream.jpg);
+}
+.cards-pg5 > h1 {
+    color: black;
+}

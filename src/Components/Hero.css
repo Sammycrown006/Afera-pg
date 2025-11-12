@@ -1,0 +1,50 @@
+/*video {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    z-index: -1;
+}*/
+.hero-container {
+    background: url(../assets/bg-pics/Clock-bg.jpg) center center/cover no-repeat;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    object-fit: contain;
+    color: white;
+}
+.hero-container h1 {
+    font-size: 4rem;
+    font-weight: 100;
+    margin-bottom: 1rem;
+    font-family: 'Courier New', Courier, monospace;
+    letter-spacing: 2px;
+}
+.hero-container p {
+    margin: 0.5rem 0px;
+    font-size: 1.5rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.hero-btns {
+    margin: 1rem;
+}
+.hero-btns .btn {
+    margin: 6px;
+    backdrop-filter: blur(2px);
+}
+@media (max-width: 960px) {
+    .hero-container h1 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+    .hero-container p {
+        font-size: 1.2rem;
+    }
+    .hero-btns .btn {
+       font-size: 1rem;
+}
+
+}
